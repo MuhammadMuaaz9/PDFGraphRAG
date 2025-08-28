@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+langchain-core
+langchain-community
+langchain-experimental
+langchain-neo4j
+openai
+neo4j
+python-dotenv
+PyMuPDF
